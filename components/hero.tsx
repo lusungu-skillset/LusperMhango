@@ -2,6 +2,7 @@ import Image from 'next/image'
 import { FlowLines } from '@/components/flow-lines'
 import { TextLink } from '@/components/text-link'
 import { profile } from '@/lib/content'
+import portrait from '@/public/images/portrait-transparent.png'
 
 export function Hero() {
   return (
@@ -41,10 +42,8 @@ export function Hero() {
 
         <div className="min-w-0 self-end md:-ml-[8%]">
           <Image
-            src="/images/portrait-transparent.png"
+            src={portrait}
             alt="Portrait of Lusungu Mhango"
-            width={1120}
-            height={1400}
             priority
             sizes="(max-width: 768px) 100vw, 45vw"
             className="mx-auto h-auto max-h-[min(640px,74svh)] w-auto max-w-full mask-b-from-90% mask-b-to-100% md:ml-auto md:mr-0"

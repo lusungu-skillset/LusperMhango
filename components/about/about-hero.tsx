@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import { TextLink } from '@/components/text-link'
 import { about, experience, profile } from '@/lib/content'
+import portrait from '@/public/images/portrait-transparent.png'
 
 export function AboutHero() {
   return (
@@ -22,12 +23,10 @@ export function AboutHero() {
       </div>
 
       <div className="mt-8 grid items-center gap-10 md:mt-12 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1fr)] lg:gap-[8%]">
-        <figure className="relative mx-auto w-full max-w-[420px] overflow-hidden rounded-lg bg-muted lg:max-w-none">
+        <figure className="relative mx-auto w-full max-w-[420px] overflow-hidden rounded-lg lg:max-w-none">
           <Image
-            src="/images/portrait-transparent.png"
+            src={portrait}
             alt="Portrait of Lusungu Mhango"
-            width={1120}
-            height={1400}
             priority
             sizes="(max-width: 479px) 100vw, (max-width: 1023px) 420px, 42vw"
             className="aspect-[4/5] w-full object-cover object-top"
