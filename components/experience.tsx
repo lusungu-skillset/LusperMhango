@@ -1,3 +1,4 @@
+import { MindsetOrbit } from '@/components/mindset-orbit'
 import { experience, experienceIntro } from '@/lib/content'
 
 export function Experience() {
@@ -8,7 +9,7 @@ export function Experience() {
       className="scroll-mt-16 bg-inverse text-inverse-foreground"
     >
       <div className="site-container grid gap-10 py-[55px] md:py-[95px] lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-[8%]">
-        <div className="lg:sticky lg:top-28 lg:self-start">
+        <div className="min-w-0 lg:sticky lg:top-28 lg:self-start">
           <p className="type-small font-medium">02 / Experience</p>
           <h2 id="experience-title" className="type-section mb-6 mt-[30px] text-balance md:mt-10">
             Professional experience.
@@ -16,6 +17,7 @@ export function Experience() {
           <p className="type-body max-w-[640px] text-inverse-muted">
             {experienceIntro}
           </p>
+          <MindsetOrbit />
           <p className="type-small mt-6 text-inverse-muted">
             Professional references available upon request.
           </p>

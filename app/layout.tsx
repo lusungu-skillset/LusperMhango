@@ -16,11 +16,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: {
     default: 'Lusungu Mhango | Full-Stack Developer & Aspiring DevOps Engineer',
-    template: '%s | Lusungu Mhango',
+    template: '| Lusungu Mhango',
   },
   description:
     'Portfolio of Lusungu Mhango, a full-stack developer and aspiring DevOps engineer with experience in ICT support, field research and web application projects.',
-  generator: 'v0.app',
+
   openGraph: {
     type: 'website',
     siteName: 'Lusungu Mhango',
